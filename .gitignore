@@ -1,0 +1,18 @@
+# Python environments
+venv/
+paddle-venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE and test files
+.vscode/
+.pytest_cache/
+
+# Secrets
+.streamlit/secrets.toml
+
+# Model weights
+*.pth
