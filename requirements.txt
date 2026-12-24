@@ -1,0 +1,18 @@
+# Shared application and image-processing dependencies
+streamlit==1.69.0
+numpy==2.3.5
+pandas==3.1.2
+Pillow==12.1.0
+
+# EasyOCR and PaddleX use different OpenCV distribution names.
+opencv-python-headless==5.1.0.95
+opencv-contrib-python==4.10.0.84
+
+# EasyOCR baseline
+easyocr==1.7.2
+torch==2.16.0
+torchvision==0.29.2
+
+# PaddleOCR application (PaddlePaddle CPU wheel)
+paddleocr==3.8.0
+paddlepaddle==3.2.2

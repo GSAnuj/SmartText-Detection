@@ -1,18 +1,51 @@
 # Python environments
+.venv/
 venv/
 paddle-venv/
-.venv/
+env/
 
-# Python cache
+# Python caches and test artifacts
 __pycache__/
 *.py[cod]
-
-# IDE and test files
-.vscode/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Secrets
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
 .streamlit/secrets.toml
 
-# Model weights
+# Downloaded OCR models and caches
+.paddlex/
+.paddleocr/
+.easyocr/
+model_cache/
+models/
+*.pdmodel
+*.pdiparams
+*.pdiparams.info
 *.pth
+*.pt
+*.onnx
+*.ckpt
+*.safetensors
+
+# Temporary files and generated app outputs
+*.tmp
+*.log
+*.bak
+outputs/
+detected_text.csv
+paddle_detections.csv
+annotated_image.png
+paddle_annotated.png
